@@ -1,0 +1,80 @@
+:root {
+--bg-light: #ffffff;
+--text-light: #111827;
+--bg-dark: #181818;
+--text-dark: #ffffff;
+--card: #f3f4f6;
+}
+
+
+body, html, #root {
+height: 100%;
+margin: 0;
+font-family: Inter, Roboto, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial;
+}
+
+
+.app.theme-light {
+background: var(--bg-light);
+color: var(--text-light);
+}
+
+
+.app.theme-dark {
+background: var(--bg-dark);
+color: var(--text-dark);
+}
+
+
+.container {
+max-width: 1100px;
+margin: 20px auto;
+padding: 16px;
+}
+
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 16px;
+border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+
+.nav-links a { margin-right: 12px; text-decoration: none; }
+.card { background: rgba(255,255,255,0.06); padding: 12px; border-radius: 8px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 12px; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 8px 10px; border: 1px solid rgba(0,0,0,0.06); }
+.btn { padding: 8px 10px; border-radius: 6px; cursor: pointer; }
+.input, textarea, select { padding: 8px; width: 100%; box-sizing: border-box; border-radius: 6px; }
+
+
+/* Theme-specific small tweaks */
+.app.theme-light .card { background: var(--card); color: var(--text-light); }
+.app.theme-dark .card { background: #222; color: var(--text-dark); }
+
+
+.badge { display: inline-block; padding: 4px 8px; border-radius: 999px; font-weight: 600; }
+.badge.green { background: #e6fffa; color: #0f766e; }
+.badge.blue { background: #e6f2ff; color: #184e9b; }
+.badge.orange { background: #fff7ed; color: #b45309; }
+.badge.red { background: #ffefef; color: #9b1c1c; }
+.card.colorful {
+ background: linear-gradient(135deg, #6a11cb, #2575fc);
+ color: white;
+}
+
+.badge.green { background: #22c55e; }
+.badge.blue { background: #3b82f6; }
+.badge.orange { background: #f97316; }
+.badge.red  { background: #ef4444; }
+
+.btn.warning {
+ background: #facc15;
+ color: black;
+}
+.btn.warning:hover {
+ background: #eab308;
+}

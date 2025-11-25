@@ -1,0 +1,26 @@
+[
+ {
+  "id": "1",
+  "name": "Asha R",
+  "roll": "R001",
+  "attendance": { "daysPresent": 18, "totalDays": 20 },
+  "marks": { "Math": 88, "Science": 79, "English": 92 },
+  "remarks": "Good progress"
+ },
+ {
+  "id": "2",
+  "name": "Deepak S",
+  "roll": "R002",
+  "attendance": { "daysPresent": 15, "totalDays": 20 },
+  "marks": { "Math": 72, "Science": 68, "English": 75 },
+  "remarks": "Needs improvement in Science"
+ },
+ {
+  "id": "3",
+  "name": "Maya P",
+  "roll": "R003",
+  "attendance": { "daysPresent": 20, "totalDays": 20 },
+  "marks": { "Math": 95, "Science": 91, "English": 90 },
+  "remarks": "Excellent"
+ }
+]
